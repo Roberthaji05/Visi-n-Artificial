@@ -13,6 +13,7 @@ datos/referencias/*
 !datos/referencias/.gitkeep
 datos/salida/*
 !datos/salida/.gitkeep
+!datos/salida/mosaico_dataset.jpg
 
 # --- Python ---
 __pycache__/

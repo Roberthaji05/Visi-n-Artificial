@@ -23,6 +23,17 @@ segmentación de la clase `televisor`.
 3. Se quitaron duplicados (misma URL, mismo archivo o casi idénticos por *dHash*),
    se convirtió todo a JPG y se renumeró.
 
+### Mosaico del dataset
+
+`datos/salida/mosaico_dataset.jpg` muestra las 116 imágenes. Se generó con la
+función `generar_mosaico` del script de SAM 3 (sin segmentar, son las imágenes originales):
+
+```bash
+python scripts/mosaico_dataset.py datos/raw/televisor -o datos/salida/mosaico_dataset.jpg
+```
+
+![Mosaico del dataset](datos/salida/mosaico_dataset.jpg)
+
 ### Siguiente paso: segmentar con SAM 3
 
 ```bash
